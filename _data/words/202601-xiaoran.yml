@@ -1442,7 +1442,7 @@ days:
     cn: 小提琴
   - en: colourful
     cn: 色彩缤纷的
-- date: "2026/02/22"
+- date: "2026/02/28"
   words:        
   - en: "dragon boat race"
     cn: 龙舟赛
@@ -1504,6 +1504,8 @@ days:
     cn: 第五
   - en: first
     cn: 第一
+- date: "2026/03/01"
+  words:        
   - en: fourth
     cn: 第四
   - en: invitation
@@ -1560,10 +1562,12 @@ days:
     cn: 农民
   - en: fly
     cn: 驾驶（飞机）
-  - en: "（be）good at"
+  - en: "be good at"
     cn: 擅长
   - en: help
     cn: 帮助
+- date: "2026/03/02"
+  words:      
   - en: "in the future"
     cn: 在将来
   - en: lifeguard
@@ -1624,6 +1628,8 @@ days:
     cn: （两者）都
   - en: class
     cn: 班级
+- date: "2026/03/03"
+  words: 
   - en: different
     cn: 不同的
   - en: "each other"
@@ -1652,9 +1658,9 @@ days:
     cn: 足够的
   - en: face
     cn: 朝；面向
-  - en: "（be）far from"
+  - en: "be far from"
     cn: 离......远
-  - en: "（be）happy with"
+  - en: "be happy with"
     cn: 对......满意
   - en: miss
     cn: 想念
@@ -1664,6 +1670,8 @@ days:
     cn: 向北；朝北；北；北方
   - en: share
     cn: 共有；合用
+- date: "2026/03/04"
+  words:     
   - en: south
     cn: 向南；朝南；南；南方
   - en: study
@@ -1704,6 +1712,8 @@ days:
     cn: 博物馆
   - en: right
     cn: 向右；右边
+- date: "2026/03/05"
+  words:        
   - en: shark
     cn: 鲨鱼
   - en: turn
@@ -1744,6 +1754,8 @@ days:
     cn: 牙医
   - en: either
     cn: （用于否定句）也
+- date: "2026/03/06"
+  words:      
   - en: fever
     cn: 发烧
   - en: "have a rest"
@@ -1784,6 +1796,8 @@ days:
     cn: 其次；接下来
   - en: part
     cn: 部分
+- date: "2026/03/07"
+  words:     
   - en: pour
     cn: 倒出
   - en: quickly
@@ -1822,8 +1836,10 @@ days:
     cn: 猛烈的
   - en: hope
     cn: 希望
-  - en: "（be）made of"
+  - en: "be made of"
     cn: 由......做成
+- date: "2026/03/08"
+  words:         
   - en: softly
     cn: 轻轻地；轻柔地
   - en: strongly
@@ -1864,6 +1880,8 @@ days:
     cn: 吸烟
   - en: start
     cn: 发生；生（火）
+- date: "2026/03/08"
+  words:         
   - en: "the Stone Age"
     cn: 石器时代
   - en: throw...away
