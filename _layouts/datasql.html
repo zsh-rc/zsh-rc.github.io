@@ -19,7 +19,12 @@ layout: default
             {% assign remark = page.source | append: " - " | append: day.date %}
             {% for word in day.words %}
                 {% capture line %}
-                INSERT INTO EnglishTranslations (Sentence, Meaning, Remark) VALUES ('{{ word.en | replace: "'", "''" }}', N'{{ word.cn | replace: "'", "''" }}', '{{ remark }}');
+                INSERT INTO [dbo].[EnglishWords-xiaoran]
+           ([Id]
+           ,[Word]
+           ,[Meaning]
+           ,[Remark]
+           ,[Book]) VALUES (newid(),'{{ word.en | replace: "'", "''" }}', N'{{ word.cn | replace: "'", "''" }}', '{{ remark }}', 'shpsv');
                 {% endcapture %}
 
                 {% assign sql = sql | append: line | append: "\r\n" %}
